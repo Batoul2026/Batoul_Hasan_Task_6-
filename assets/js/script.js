@@ -167,26 +167,3 @@ slide.style. transform= "translateX( calc("+ count+"*(-100% - 24px)))";
 });
 })
 
-// let left = document.querySelector("#left");
-// let right = document.querySelector("#right");
-// let count = 0;
-
-// left.addEventListener("click", () => {
-//     if (count === slides.length - 1) {
-//         count = 0;
-//     } else {
-//         count++;
-//     }
-
-//     slidesContainer.style.transform = `translateX(calc(${count} * (-100% - 24px)))`;
-// });
-
-// right.addEventListener("click", () => {
-//     if (count === 0) {
-//         count = slides.length - 1;
-//     } else {
-//         count--;
-//     }
-
-//     slidesContainer.style.transform = `translateX(calc(${count} * (-100% - 24px)))`;
-// });
