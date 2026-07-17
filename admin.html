@@ -1,0 +1,43 @@
+
+
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <title>admin</title>
+</head>
+<body>
+    <h2>لوحة تحكم-ادارة المنتجات</h2>
+   <div style="display: flex; margin-top: 50px;">
+    
+    <form class="addNewProduct">
+        <h5>Add New Product</h5>
+        <input type="text" name="" id="" placeholder="Product Name" class="ProductName">
+        <input type="number" name="" id="" placeholder="Price" class="Productprice">
+        <select name="" id="" required class="productCategory select">
+            <option value="" >Category</option>
+            <option value="Perfume">Perfume</option>
+            <option value="Makeup">Makeup</option>
+            <option value="Skincare">Skincare</option>
+        </select>
+        <input type="url" name="" class="ImageURL" placeholder="Image URL" style="border: none;">
+        <input type="submit" value="send" class="send">
+    </form>
+     <img src="./assets/New folder/BCO.9c67d95c-8d41-4ebe-9213-10a0a3691525.png" alt="" style="width: 500px; border-radius: 40px;">
+   </div>
+    <div style="display: flex; gap: 30px;margin: 50px; flex-wrap: wrap;" id="cards">
+         <!-- <div class="${product.category}" style="background-color:palevioletred; width:200px;height:300px">
+                <img src="${product.img}" alt="${product.name}" >
+                <h3>${product.name}</h3>
+                <p>${product.price}</p>
+                <p>${product.category}</p>
+
+                <button class="editBtn" style="width: 50px; margin-top: 20px;">تعديل</button>
+                <button class="deleteBtn">حذف</button>
+            </div>
+   </div> -->
+    <script src="./assets/js/script.js"></script>
+</body>
+</html>
